@@ -1,0 +1,4 @@
+species,penguin_count,average_body_mass_g,median_body_mass_g,average_flipper_length_mm,average_bill_length_mm
+Adelie,152,3700.66,3700.0,189.95,38.79
+Chinstrap,68,3733.09,3700.0,195.82,48.83
+Gentoo,124,5075.4,5000.0,217.18,47.5
